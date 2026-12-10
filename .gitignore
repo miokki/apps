@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+# pobrany, niezaufany kod (audyt: raport/AUDYT.md) – nie wersjonujemy
+kits/

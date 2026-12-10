@@ -1,0 +1,29 @@
+{
+ "title": "Św. Mikołaj z Miry",
+ "style": "obraz",
+ "tts_rate": 165,
+ "scenes": [
+  {"kind": "harbor", "voice": "Zanim stał się postacią w czerwonym płaszczu, był biskupem. Mikołaj z Miry, czwarty wiek, wybrzeże dzisiejszej Turcji.",
+   "params": {"title": "Święty Mikołaj\nz Miry", "subtitle": "biskup, nie bajka"}},
+  {"kind": "scroll", "voice": "Pewnych faktów jest niewiele: imię, miasto, urząd biskupa i kult, który trwa od starożytności. Resztę przekazała tradycja. Oto najsłynniejsza z jej opowieści.",
+   "params": {"head": "Co wiemy?", "items": ["Biskup Miry w Licji, IV w.", "Kult od starożytności, wspomnienie 6 grudnia", "Szczegóły życia: tradycja i legendy (żywoty od IX w.)"], "marks": ["✓", "✓", "?"]}},
+  {"kind": "nighthouse", "voice": "W mieście żył ubogi ojciec trzech córek. Bez posagu nie mogły wyjść za mąż i groził im los znacznie gorszy. Pewnej nocy przez okno wpadł mieszek złota. Potem drugi. Za trzecim razem ojciec wybiegł, by zobaczyć dobroczyńcę.",
+   "params": {"count": 3}},
+  {"kind": "bishop", "voice": "To był Mikołaj. Według tradycji prosił tylko o jedno: żeby nikomu o tym nie mówić. Jako biskup miał bronić wiary i ubogich.",
+   "params": {}},
+  {"kind": "storm", "voice": "Opowiadano też, że modlitwą uciszył burzę na morzu. Dlatego żeglarze od wieków uważają go za swojego patrona.",
+   "params": {"calm_at": 0.55}},
+  {"kind": "voyage", "voice": "W tysiąc osiemdziesiątym siódmym roku żeglarze z Bari wywieźli jego relikwie z Miry do Italii. Spoczywają w Bari do dziś.",
+   "params": {"big": "1087"}},
+  {"kind": "winter", "voice": "Jezus mówi: niech nie wie lewica twoja, co czyni prawica twoja. Szóstego grudnia nie chodzi o prezent, tylko o dar, za który nikt nie musi dziękować. Komu możesz dziś pomóc po cichu?",
+   "params": {"line": "„niech nie wie lewica twoja, co czyni prawica twoja” (Mt 6,3)"}},
+  {"kind": "psources", "voice": "Źródła znajdziesz w opisie.", "min_dur": 4.0,
+   "params": {"head": "ŹRÓDŁA (pełne dane w opisie)", "items": [
+     "Martyrologium Romanum, 6 grudnia",
+     "Michał Archimandryta, Żywot św. Mikołaja (IX w.)",
+     "Jakub de Voragine, Złota legenda (ok. 1260), rozdz. o św. Mikołaju",
+     "Translacja relikwii do Bari, 1087 (Bazylika św. Mikołaja w Bari)",
+     "Mt 6,3 – Biblia ks. J. Wujka (1599), pisownia uwspółcześniona",
+     "Legenda o posagu i burzy – tradycja, nie fakt historyczny pewny"]}}
+ ]
+}

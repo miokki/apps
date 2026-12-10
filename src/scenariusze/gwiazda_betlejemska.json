@@ -1,0 +1,132 @@
+{
+ "title": "Gwiazda betlejemska – akta sprawy",
+ "style": "akta",
+ "tts_rate": 170,
+ "scenes": [
+  {
+   "kind": "title",
+   "voice": "Akta sprawy numer jeden. Gwiazda betlejemska. Jedno zdanie z Ewangelii, a astronomowie spierają się o nie od czterystu lat.",
+   "params": {
+    "case_no": "AKTA SPRAWY NR 001",
+    "title": "GWIAZDA BETLEJEMSKA",
+    "subtitle": "Co widzieli Mędrcy?",
+    "stamp": "DO ZBADANIA"
+   }
+  },
+  {
+   "kind": "card",
+   "voice": "Święty Mateusz pisze, że mędrcy ze Wschodu przyszli do Jerozolimy i pytali: gdzie jest nowo narodzony król żydowski? Widzieliśmy jego gwiazdę.",
+   "params": {
+    "head": "Mt 2,2 · Biblia ks. Wujka",
+    "font": "serif_italic",
+    "size": 58,
+    "body": "„Gdzie jest, który się narodził, król żydowski? Widzieliśmy bowiem gwiazdę jego na wschodzie i przyszliśmy pokłonić się jemu.”",
+    "hl": [
+     2,
+     3
+    ],
+    "hl_at": 2.2,
+    "stamp": "ŹRÓDŁO GŁÓWNE"
+   }
+  },
+  {
+   "kind": "timeline",
+   "voice": "Pierwsza poszlaka to Herod. Według Józefa Flawiusza zmarł najpewniej w czwartym roku przed naszą erą. Jezus musiał urodzić się wcześniej. Na niebie tych lat dzieje się sporo.",
+   "params": {
+    "head": "OŚ CZASU (lata p.n.e.)",
+    "range": [
+     12,
+     1
+    ],
+    "events": [
+     [
+      12,
+      "kometa Halleya",
+      false
+     ],
+     [
+      7,
+      "Jowisz + Saturn ×3",
+      false
+     ],
+     [
+      5,
+      "„nowa gwiazda” (Chiny)",
+      false
+     ],
+     [
+      4,
+      "śmierć Heroda (Flawiusz)",
+      true
+     ],
+     [
+      2,
+      "Jowisz + Wenus",
+      false
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "starchart",
+   "voice": "Dowód A. Jan Kepler obliczył, że w siódmym roku przed naszą erą Jowisz i Saturn zbliżyły się do siebie trzy razy w gwiazdozbiorze Ryb. Dla starożytnych obserwatorów nieba taki znak mógł mówić o narodzinach władcy.",
+   "params": {
+    "mode": "triple",
+    "tag": "DOWÓD A",
+    "caption": "7 r. p.n.e. – rekonstrukcja poglądowa"
+   }
+  },
+  {
+   "kind": "starchart",
+   "voice": "Dowód B. Chińska kronika dynastii Han notuje wiosną piątego roku przed naszą erą nowy obiekt na niebie, widoczny ponad siedemdziesiąt dni. Może kometa, może nowa.",
+   "params": {
+    "mode": "comet",
+    "tag": "DOWÓD B",
+    "constellation": "niebo wschodnie (schemat)"
+   }
+  },
+  {
+   "kind": "starchart",
+   "voice": "Dowód C. Siedemnastego czerwca drugiego roku przed naszą erą Jowisz i Wenus zbliżyły się tak, że gołym okiem mogły wyglądać jak jedna gwiazda. Problem: to już po śmierci Heroda, chyba że datujemy ją inaczej.",
+   "params": {
+    "mode": "merge",
+    "tag": "DOWÓD C",
+    "big": "17 VI 2 r. p.n.e.",
+    "constellation": "Lew (schemat)"
+   }
+  },
+  {
+   "kind": "map",
+   "voice": "I najważniejsza trudność. U Mateusza gwiazda prowadzi mędrców i staje nad miejscem, gdzie było Dziecię. Planety tak się nie zachowują. Zauważ też: gwiazda doprowadziła ich do Jerozolimy, ale do Betlejem drogę wskazało Pismo, proroctwo Micheasza.",
+   "params": {
+    "head": "TRASA (schemat, nie w skali)",
+    "leg2": "Mi 5,1 / Mt 2,6\n„z ciebie bowiem wynijdzie wódz”\n~9 km na południe"
+   }
+  },
+  {
+   "kind": "verdict",
+   "voice": "Werdykt? Sprawa pozostaje otwarta. Nauka może pokazać, co działo się na niebie. Mędrcy poszli dalej, aż do żłobu. A ty, za jakim znakiem idziesz?",
+   "params": {
+    "stamp": "SPRAWA OTWARTA",
+    "line": "Niebo daje znak. Słowo wskazuje drogę."
+   }
+  },
+  {
+   "kind": "sources",
+   "voice": "Źródła znajdziesz w opisie. Kolejne akta wkrótce.",
+   "min_dur": 4.0,
+   "params": {
+    "head": "ŹRÓDŁA (pełne dane w opisie)",
+    "items": [
+     "Mt 2,1-12; Mi 5,1 – Biblia ks. J. Wujka (1599), pisownia uwspółcześniona",
+     "Józef Flawiusz, Dawne dzieje Izraela, ks. XVII (śmierć Heroda)",
+     "J. Kepler, De Stella Nova (1606) i De vero anno (1614) – koniunkcja 7 r. p.n.e.",
+     "C.J. Humphreys, The Star of Bethlehem – a Comet in 5 BC, QJRAS 32 (1991) 389-407",
+     "Koniunkcja Jowisz–Wenus 17 VI 2 r. p.n.e. – obliczenia efemeryd (np. Stellarium)",
+     "Benedykt XVI, Jezus z Nazaretu. Dzieciństwo (2012)",
+     "Animacje: rekonstrukcje poglądowe, nie w skali"
+    ]
+   }
+  }
+ ]
+}

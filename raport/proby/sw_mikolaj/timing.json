@@ -1,0 +1,58 @@
+{
+ "duration_s": 80.64,
+ "frames": 2420,
+ "audio_s": 0.5,
+ "render_encode_s": 586.5,
+ "total_wall_s": 590.4,
+ "scenes": [
+  {
+   "i": 0,
+   "kind": "harbor",
+   "start": 0.0,
+   "dur": 8.819
+  },
+  {
+   "i": 1,
+   "kind": "scroll",
+   "start": 8.819,
+   "dur": 12.204
+  },
+  {
+   "i": 2,
+   "kind": "nighthouse",
+   "start": 21.023,
+   "dur": 16.305
+  },
+  {
+   "i": 3,
+   "kind": "bishop",
+   "start": 37.329,
+   "dur": 9.402
+  },
+  {
+   "i": 4,
+   "kind": "storm",
+   "start": 46.73,
+   "dur": 8.048
+  },
+  {
+   "i": 5,
+   "kind": "voyage",
+   "start": 54.779,
+   "dur": 8.439
+  },
+  {
+   "i": 6,
+   "kind": "winter",
+   "start": 63.218,
+   "dur": 13.423
+  },
+  {
+   "i": 7,
+   "kind": "psources",
+   "start": 76.642,
+   "dur": 4.0
+  }
+ ],
+ "voice": "espeak-ng pl (placeholder)"
+}

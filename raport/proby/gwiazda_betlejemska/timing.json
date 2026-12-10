@@ -1,0 +1,64 @@
+{
+ "duration_s": 103.11,
+ "frames": 3094,
+ "audio_s": 0.5,
+ "render_encode_s": 790.8,
+ "total_wall_s": 792.2,
+ "scenes": [
+  {
+   "i": 0,
+   "kind": "title",
+   "start": 0.0,
+   "dur": 8.71
+  },
+  {
+   "i": 1,
+   "kind": "card",
+   "start": 8.71,
+   "dur": 9.778
+  },
+  {
+   "i": 2,
+   "kind": "timeline",
+   "start": 18.488,
+   "dur": 11.715
+  },
+  {
+   "i": 3,
+   "kind": "starchart",
+   "start": 30.203,
+   "dur": 14.543
+  },
+  {
+   "i": 4,
+   "kind": "starchart",
+   "start": 44.747,
+   "dur": 11.618
+  },
+  {
+   "i": 5,
+   "kind": "starchart",
+   "start": 56.365,
+   "dur": 14.849
+  },
+  {
+   "i": 6,
+   "kind": "map",
+   "start": 71.214,
+   "dur": 16.946
+  },
+  {
+   "i": 7,
+   "kind": "verdict",
+   "start": 88.16,
+   "dur": 10.946
+  },
+  {
+   "i": 8,
+   "kind": "sources",
+   "start": 99.106,
+   "dur": 4.0
+  }
+ ],
+ "voice": "espeak-ng pl (placeholder)"
+}
