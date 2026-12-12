@@ -14,14 +14,7 @@ przypuszczenie do potwierdzenia z Tobą, **[TWOJE SŁOWA]** to, co sam napisałe
 - Radca prawny w Warszawie: pełny etat i do tego własna kancelaria. Czas jest najrzadszym
   zasobem. W modelu przyjąłem realnie 4–6 h tygodniowo na projekt poboczny [ZAŁ.].
 - Katolik. Pierwotny pomysł miał charakter szczerej ewangelizacji.
-- Z Twoich notatek w Notion (meta-analiza z 9.12.2026; tu tylko jako informacja):
-  - zauważyłeś u siebie „lejek pomysłów bez filtra”, ok. 19 inicjatyw, często z postów o
-    kanałach „faceless”;
-  - zalecenie, które wtedy padło: jeden aktywny projekt poboczny, 72 h kwarantanny dla nowych
-    pomysłów, priorytet 2027 to zmiana pracy.
-
-  Nowa sesja powinna to uwzględnić. Celem nie jest dopisanie kolejnego pomysłu do lejka, tylko
-  wyklarowanie jednego i sprawdzenie go filtrem.
+- Celem nowej sesji jest wyklarowanie jednego pomysłu i sprawdzenie go, a nie mnożenie wątków.
 
 ## 2. Pierwotne zlecenie (sesja 1)
 
@@ -90,7 +83,7 @@ a nie wybierać za Ciebie.
 
 ## 6. Ograniczenia i fakty, które każdy wariant musi przejść
 
-- **Czas:** 4–6 h tygodniowo [ZAŁ.], dopóki trwa etat, kancelaria i zmiana pracy.
+- **Czas:** 4–6 h tygodniowo [ZAŁ.], przy etacie i kancelarii.
 - **Zarabianie na YouTube:** Shorts praktycznie nie zarabiają poniżej 10 mln wyświetleń
   w 90 dni. Pieniądze daje long-form albo przychód spoza platformy [FAKT].
 - **„Inauthentic content”:** pełna automatyzacja bez Twojej oryginalnej myśli i głosu grozi
@@ -123,7 +116,7 @@ a nie wybierać za Ciebie.
 6. Co z wiarą: osobna seria, ukryta wartość, czy nie w tym projekcie?
 7. Ile czasu i pieniędzy realnie dajesz w pierwszych 90 dniach?
 8. Po czym poznasz, że warto iść dalej, a po czym, że trzeba skończyć?
-9. Jak ten pomysł ma się do priorytetu 2027 (zmiana pracy) i do pozostałych z ok. 19 pomysłów?
+9. Jak ten pomysł ma się do Twoich innych zobowiązań i planów na 2027 r.?
 
 ## 8. Mapa plików (repo `miokki/apps`, gałąź `claude/clever-shannon-oex1z0`)
 

@@ -28,7 +28,7 @@ o co mi finalnie chodzi. Chcę, żebyś wyciągnął ze mnie, co mam w głowie, 
 4. **Nie przeskakuj do rozwiązań** (narzędzia, generatory, ElevenLabs, animacje), dopóki nie
    ustalimy, *co* i *dla kogo*. Technika przychodzi na końcu.
 5. Gdy odpowiadam ogólnikami („coś fajnego”, „dla ludzi”), dopytaj o jeden konkretny przykład.
-6. **Filtr na lejek pomysłów.** Mam skłonność do mnożenia inicjatyw. Gdy pojawi się nowy wątek,
+6. **Jedna nitka naraz.** Gdy pojawi się nowy wątek,
    zapisz go w „parkingu” i wróć do głównej nitki. Nie rozwijaj kilku pomysłów naraz.
 7. Mów po polsku, prosto, bez żargonu marketingowego. Nie chwal na wyrost.
 8. Rozmowa ma trwać ok. 15–25 pytań. Jeśli wcześniej wszystko będzie jasne, zaproponuj
@@ -43,7 +43,7 @@ o co mi finalnie chodzi. Chcę, żebyś wyciągnął ze mnie, co mam w głowie, 
 - miejsce wiary w tym projekcie;
 - cel na 90 dni i na rok; po czym poznam sukces, a po czym, że trzeba skończyć;
 - realne zasoby: godziny tygodniowo, budżet, umiejętności;
-- relacja do priorytetu 2027 (zmiana pracy) i do innych pomysłów.
+- relacja do moich innych zobowiązań i planów.
 
 **Na koniec przygotuj** plik `pomysl/KARTA_POMYSLU.md` z następującymi sekcjami:
 
